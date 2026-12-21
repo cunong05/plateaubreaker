@@ -1,0 +1,1 @@
+{"name":"plateaubreaker","version":"0.1.0","private":true,"description":"Find the lift that stopped moving. Hevy Labs Best Insight entry.","scripts":{"start":"node server.js","test":"node --test"},"engines":{"node":">=18"}}

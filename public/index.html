@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlateauBreaker — Find the lift that stopped moving</title>
+<link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header><div class="logo">Plateau<span>Breaker</span></div><a id="logout" href="/auth/logout" hidden>Disconnect</a></header>
+<main>
+  <section class="hero">
+    <h1>Find the lift that stopped moving.</h1>
+    <p>Connect Hevy. PlateauBreaker reads your workouts, exercise templates and body measurements, finds the lifts that have stalled, ranks the three most likely causes with evidence, and gives you one next experiment to test.</p>
+    <div class="actions">
+      <a class="btn primary" href="/auth/hevy" id="connectBtn">Connect Hevy</a>
+      <button class="btn" id="demoBtn">See sample report</button>
+    </div>
+    <p class="privacy">Read-only access. Analysis is shown only to you. Sharing is always manual, and body measurements never appear on share cards by default.</p>
+    <p class="error" id="error" hidden></p>
+  </section>
+  <section id="report" hidden>
+    <div class="demo-banner" id="demoBanner" hidden>SAMPLE DATA — this is a demo report, not a real user.</div>
+    <div class="card verdict" id="verdict"></div>
+    <h2>Top likely causes</h2>
+    <div id="causes" class="grid"></div>
+    <div class="grid tiles">
+      <div class="card" id="consistency"></div>
+      <div class="card" id="balance"></div>
+      <div class="card" id="lifts"></div>
+    </div>
+    <h2>Share card</h2>
+    <div class="share-wrap">
+      <canvas id="shareCanvas" width="640" height="800"></canvas>
+      <div class="actions col">
+        <button class="btn primary" id="downloadBtn">Download card image</button>
+        <button class="btn" id="copyBtn">Copy share text</button>
+        <label class="check"><input type="checkbox" id="hideNumbers"> Hide load numbers</label>
+      </div>
+    </div>
+    <p class="privacy">PlateauBreaker explains patterns in logged training. It cannot see sleep, nutrition, injury or technique, and it does not give medical advice. Stop and seek qualified help for pain.</p>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body></html>
